@@ -1,0 +1,16 @@
+body { background-color: #b8bec4; }
+
+/* cards */
+.product-card img {
+  width: 100%;
+  height: 180px;
+  object-fit: contain;
+  background: #e3e0e0;
+  border: 1px solid #eee;
+  border-radius: .5rem;
+  padding: .5rem;
+}
+
+.product-card .price {
+  font-weight: 600;
+}

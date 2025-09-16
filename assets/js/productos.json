@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1,
+    "title": "Auriculares In‑Ear",
+    "price": 39990,
+    "image": "assets/img/product1.svg"
+  },
+  {
+    "id": 2,
+    "title": "Mouse Inalámbrico",
+    "price": 12990,
+    "image": "assets/img/product2.svg"
+  },
+  {
+    "id": 3,
+    "title": "Teclado Compacto",
+    "price": 24990,
+    "image": "assets/img/product3.svg"
+  },
+  {
+    "id": 4,
+    "title": "Cargador USB-C",
+    "price": 9990,
+    "image": "assets/img/product1.svg"
+  }
+]
